@@ -47,6 +47,10 @@ Bot: AI stands for Artificial Intelligence.
 - Chat history storage
 - Multi-language support
 
+## Run Project
+pip install -r requirements.txt
+streamlit run app.py
+
 ## Author
 
 Sri Harika Palla
